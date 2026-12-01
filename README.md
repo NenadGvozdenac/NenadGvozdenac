@@ -7,6 +7,7 @@
 
 <br/>
 
+<a href="https://nenad-gvozdenac.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/nenad-gvozdenac-55720b246/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:nenadgvozdenacsrb@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://instagram.com/nenadgvozdenac"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
@@ -27,6 +28,7 @@ const nenad = {
   role:        "Junior Software Engineer",
   company:     "Levi9 Technology Services",
   location:    "Novi Sad, Serbia 🇷🇸",
+  portfolio:   "https://nenad-gvozdenac.vercel.app/",
   education: [
     "M.Sc. Electrical & Computer Engineering — with honours (FTN, UNS)",
     "B.Sc. Electrical & Computer Engineering — with honours (FTN, UNS)",
@@ -59,21 +61,6 @@ const nenad = {
       <sub>Feb 2025 – Jan 2026 · Novi Sad</sub>
     </td>
   </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2024-302b63?style=for-the-badge"/></td>
-    <td>
-      <b>🧪 2C</b> — <i>Software Engineer Intern</i><br/>
-      <sub>Jul 2024 – Aug 2024 · Novi Sad</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2023-302b63?style=for-the-badge"/></td>
-    <td>
-      <b>💡 NovaLite</b> — <i>Scala/Java Intern</i><br/>
-      <sub>Jun 2023 – Jul 2023 · Novi Sad</sub><br/>
-      Built the backend of a social network in <b>Scala</b> with <b>MySQL</b>, versioned with <b>Git</b>.
-    </td>
-  </tr>
 </table>
 
 ### 🎓 Education & Awards
@@ -84,6 +71,49 @@ const nenad = {
 | 🏛️ **Faculty of Technical Sciences, University of Novi Sad** | **B.Sc.** Electrical & Computer Engineering — *with honours* · 2021 – 2025 |
 | ☁️ **Amazon Web Services** | **AWS Certified Cloud Practitioner** |
 | 🎖️ **Fond za mlade talente** | **Dositeja Scholarship** — Bachelor (2024 – 2025) & Master (2025 – 2026) |
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://zakazi.co.rs">ZAKAŽI</a></h3>
+      A digital appointment book for beauty salons. Salons manage bookings, staff and clients in one place, while clients book on their own, any time, through the iOS and Android apps.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Booking%20platform-302b63?style=flat-square"/>
+      <img src="https://img.shields.io/badge/iOS%20%26%20Android-302b63?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Web-302b63?style=flat-square"/>
+      <br/><br/>
+      <a href="https://zakazi.co.rs"><img src="https://img.shields.io/badge/Visit-Website-24c6dc?style=for-the-badge"/></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://gw2-arcdps-helper.vercel.app">GW2 ArcDPS Helper</a></h3>
+      A combat-log tracker for Guild Wars 2 squads. A desktop uploader and an in-game addon send logs automatically; the web app recognises 58 bosses and shows clears, kill times and squad DPS live, with Discord notifications.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Web%20app-302b63?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Desktop%20app-302b63?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Game%20addon-302b63?style=flat-square"/>
+      <br/><br/>
+      <a href="https://gw2-arcdps-helper.vercel.app"><img src="https://img.shields.io/badge/Visit-Website-24c6dc?style=for-the-badge"/></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://nenadutility-website.vercel.app">Nenad Utility</a></h3>
+      A free Windows app that puts your PC's sound and wireless device batteries in one window: switch audio devices, see which app plays where, draw your own EQ curve, and check mouse, keyboard, phone and controller battery levels.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Desktop%20app-302b63?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Windows-302b63?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Open%20source-302b63?style=flat-square"/>
+      <br/><br/>
+      <a href="https://nenadutility-website.vercel.app"><img src="https://img.shields.io/badge/Visit-Website-24c6dc?style=for-the-badge"/></a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://nenad-gvozdenac.vercel.app/"><img src="https://img.shields.io/badge/See%20more%20on%20my-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+</div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
