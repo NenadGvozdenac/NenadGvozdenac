@@ -78,7 +78,7 @@ const nenad = {
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://zakazi.co.rs">ZAKAŽI</a></h3>
       A digital appointment book for beauty salons. Salons manage bookings, staff and clients in one place, while clients book on their own, any time, through the iOS and Android apps.
       <br/><br/>
@@ -88,7 +88,7 @@ const nenad = {
       <br/><br/>
       <a href="https://zakazi.co.rs"><img src="https://img.shields.io/badge/Visit-Website-24c6dc?style=for-the-badge"/></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://gw2-arcdps-helper.vercel.app">GW2 ArcDPS Helper</a></h3>
       A combat-log tracker for Guild Wars 2 squads. A desktop uploader and an in-game addon send logs automatically; the web app recognises 58 bosses and shows clears, kill times and squad DPS live, with Discord notifications.
       <br/><br/>
@@ -98,7 +98,9 @@ const nenad = {
       <br/><br/>
       <a href="https://gw2-arcdps-helper.vercel.app"><img src="https://img.shields.io/badge/Visit-Website-24c6dc?style=for-the-badge"/></a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://nenadutility-website.vercel.app">Nenad Utility</a></h3>
       A free Windows app that puts your PC's sound and wireless device batteries in one window: switch audio devices, see which app plays where, draw your own EQ curve, and check mouse, keyboard, phone and controller battery levels.
       <br/><br/>
@@ -107,6 +109,16 @@ const nenad = {
       <img src="https://img.shields.io/badge/Open%20source-302b63?style=flat-square"/>
       <br/><br/>
       <a href="https://nenadutility-website.vercel.app"><img src="https://img.shields.io/badge/Visit-Website-24c6dc?style=for-the-badge"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://smalltv-buddy.vercel.app">SmallTV buddy</a></h3>
+      A pixel robot on a small Wi-Fi desk screen that shows what Claude Code is doing, when it needs you and how much of your usage limits is left. When the editor is closed, it switches to PC temperatures and the song on Spotify.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Desk%20gadget-302b63?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Desktop%20app-302b63?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Open%20source-302b63?style=flat-square"/>
+      <br/><br/>
+      <a href="https://smalltv-buddy.vercel.app"><img src="https://img.shields.io/badge/Visit-Website-24c6dc?style=for-the-badge"/></a>
     </td>
   </tr>
 </table>
